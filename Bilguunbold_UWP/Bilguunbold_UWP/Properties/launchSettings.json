@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Bilguunbold_UWP": {
+      "commandName": "MsixPackage"
+    }
+  }
+}
